@@ -1,0 +1,52 @@
+:root{--bg:#c9d3bf;--card:#f8f3e6;--beige:#eadfc6;--sage:#7f9577;--sage-d:#4f6549;--gold:#b8994f;--ink:#3b4636;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2c3528}}
+:root[data-theme="dark"]{--bg:#2c3528}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.6;display:flex;justify-content:center;padding:16px}
+.card{width:100%;max-width:440px;background:var(--card);border-radius:220px 220px 18px 18px;border:1.5px solid var(--gold);outline:6px solid var(--card);outline-offset:-12px;box-shadow:0 10px 30px rgba(0,0,0,.18);overflow:hidden;text-align:center;position:relative}
+.card:before{content:"";position:absolute;inset:0;opacity:.07;pointer-events:none;background:repeating-conic-gradient(var(--sage-d) 0 25%,transparent 0 50%) 0 0/28px 28px}
+.in{position:relative;padding:32px 26px 28px}
+svg{display:block;margin:0 auto}
+.moon{transform-origin:96px 58px;animation:moon-glow 4s ease-in-out infinite}
+.star{transform-origin:111px 55px;animation:twinkle 2.4s ease-in-out infinite}
+.lantern{transform-box:fill-box;transform-origin:top center;animation:sway 3s ease-in-out infinite}
+.floaters{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.floater{position:absolute;color:var(--gold);opacity:.45;animation:float-up 8s ease-in-out infinite;font-size:1.35rem}
+.floater:nth-child(11n+4),.floater:nth-child(11n+9){font-size:1.7rem}
+.floater:nth-child(8n+1){animation-delay:-.5s}
+.floater:nth-child(8n+2){animation-delay:-1.5s}
+.floater:nth-child(8n+3){animation-delay:-2.5s}
+.floater:nth-child(8n+4){animation-delay:-3.5s}
+.floater:nth-child(8n+5){animation-delay:-4.5s}
+.floater:nth-child(8n+6){animation-delay:-5.5s}
+.floater:nth-child(8n+7){animation-delay:-6.5s}
+.floater:nth-child(8n+8){animation-delay:-7.5s}
+@keyframes moon-glow{50%{filter:drop-shadow(0 0 7px rgba(184,153,79,.55));transform:rotate(-5deg)}}
+@keyframes twinkle{50%{opacity:.45;transform:scale(.8)}}
+@keyframes sway{50%{transform:rotate(5deg)}}
+@keyframes float-up{50%{transform:translateY(-13px) rotate(12deg);opacity:.9}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+.small{letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;color:var(--sage-d);margin:10px 0 2px}
+h1{font-weight:400;font-size:2.1rem;line-height:1.15;margin:4px 0 6px;color:var(--sage-d)}
+.prince{color:var(--gold);font-style:italic;font-size:1.05rem;margin:0 0 14px}
+.orn{color:var(--gold);letter-spacing:.5em;margin:10px 0}
+.msg{font-size:.98rem;margin:10px 0}
+.box{background:var(--beige);border:1px solid var(--gold);border-radius:14px;padding:16px;margin:16px 0}
+.box dt{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sage-d);margin-top:10px}
+.box dt:first-child{margin-top:0}.box dd{margin:2px 0 0;font-size:1.02rem}
+.note{background:#fff8e1;border-left:3px solid var(--gold);text-align:left;padding:10px 12px;font-size:.88rem;border-radius:6px;margin:14px 0}
+.btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+a.b,button.b{font:inherit;font-size:.9rem;padding:10px 16px;border-radius:999px;border:1px solid var(--sage-d);background:transparent;color:var(--sage-d);text-decoration:none;cursor:pointer}
+button.pri{background:var(--sage-d);color:#fff}
+button.b:disabled{opacity:.5}
+h2{font-weight:400;font-size:1.35rem;color:var(--sage-d);margin:24px 0 2px}
+#audioPlayer{display:none}
+form{text-align:left;margin-top:12px}
+label{display:block;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--sage-d);margin:12px 0 4px}
+input[type=text],select{width:100%;font:inherit;font-size:1rem;padding:11px 12px;border:1px solid var(--sage);border-radius:10px;background:#fffdf7;color:#3b4636}
+.radios{display:flex;gap:8px}.radios label{flex:1;margin:0;text-transform:none;letter-spacing:0;font-size:.95rem;border:1px solid var(--sage);border-radius:10px;padding:10px;text-align:center;background:#fffdf7;cursor:pointer;color:var(--ink)}
+.radios input{margin-right:6px}
+#status{margin-top:12px;text-align:center;font-size:.92rem}
+.deadline{font-size:.82rem;color:var(--sage-d);text-align:center;margin-top:4px}
