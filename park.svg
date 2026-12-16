@@ -1,0 +1,116 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900">
+  <defs>
+    <linearGradient id="grass" x2="0" y2="1">
+      <stop stop-color="#a9db65"/>
+      <stop offset=".5" stop-color="#75b947"/>
+      <stop offset="1" stop-color="#478b39"/>
+    </linearGradient>
+    <linearGradient id="hill" x2="0" y2="1">
+      <stop stop-color="#bce77a"/>
+      <stop offset="1" stop-color="#79b94c"/>
+    </linearGradient>
+    <linearGradient id="path" x2="0" y2="1">
+      <stop stop-color="#f6dcae"/>
+      <stop offset="1" stop-color="#d6ae78"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Distant bushes -->
+  <path d="M0 155 Q50 90 105 135 Q155 75 210 130
+           Q260 80 320 132 Q390 75 450 133
+           Q520 80 575 128 Q650 75 705 132
+           Q780 75 835 130 Q870 100 900 140
+           L900 350 L0 350Z"
+    fill="#659e46"/>
+
+  <!-- Bush details -->
+  <g fill="#82b653">
+    <circle cx="65" cy="138" r="32"/>
+    <circle cx="117" cy="125" r="34"/>
+    <circle cx="195" cy="131" r="35"/>
+    <circle cx="290" cy="127" r="30"/>
+    <circle cx="390" cy="128" r="35"/>
+    <circle cx="495" cy="127" r="32"/>
+    <circle cx="610" cy="128" r="35"/>
+    <circle cx="725" cy="126" r="32"/>
+    <circle cx="845" cy="130" r="35"/>
+  </g>
+
+  <!-- Main meadow -->
+  <path d="M0 190 Q140 120 270 168
+           Q410 205 535 155
+           Q695 105 900 175
+           L900 350 L0 350Z"
+    fill="url(#hill)"/>
+
+  <!-- Far grass highlights -->
+  <path d="M0 222 Q170 164 300 208
+           Q470 242 610 190 Q760 155 900 210"
+    fill="none" stroke="#c6ec8a" stroke-width="7" opacity=".5"/>
+
+  <!-- Winding park path -->
+  <path d="M0 285 Q170 265 315 300
+           Q460 337 590 274
+           Q710 218 900 257
+           L900 310
+           Q725 267 620 317
+           Q460 380 300 334
+           Q140 296 0 329Z"
+    fill="url(#path)" stroke="#d5b27f" stroke-width="2"/>
+
+  <!-- Foreground grass -->
+  <path d="M0 305 Q160 280 310 321
+           Q465 370 620 312
+           Q770 250 900 290
+           L900 350 L0 350Z"
+    fill="url(#grass)"/>
+
+  <!-- Grass blades -->
+  <g stroke="#387c35" stroke-width="2" fill="none"
+     stroke-linecap="round">
+    <path d="M40 340 l-8 -18 M40 340 l9 -15
+             M160 333 l-7 -17 M160 333 l11 -14
+             M360 345 l-8 -17 M360 345 l10 -13
+             M680 336 l-8 -17 M680 336 l10 -14
+             M820 330 l-7 -17 M820 330 l10 -14"/>
+  </g>
+
+  <!-- Small flowers -->
+  <g>
+    <g fill="#fff9e9">
+      <circle cx="80" cy="303" r="5"/>
+      <circle cx="88" cy="303" r="5"/>
+      <circle cx="84" cy="296" r="5"/>
+      <circle cx="84" cy="310" r="5"/>
+      <circle cx="380" cy="318" r="5"/>
+      <circle cx="388" cy="318" r="5"/>
+      <circle cx="384" cy="311" r="5"/>
+      <circle cx="384" cy="325" r="5"/>
+      <circle cx="760" cy="299" r="5"/>
+      <circle cx="768" cy="299" r="5"/>
+      <circle cx="764" cy="292" r="5"/>
+      <circle cx="764" cy="306" r="5"/>
+    </g>
+    <g fill="#f3c94f">
+      <circle cx="84" cy="303" r="3"/>
+      <circle cx="384" cy="318" r="3"/>
+      <circle cx="764" cy="299" r="3"/>
+    </g>
+  </g>
+
+  <!-- Small shrubs -->
+  <g fill="#4e913c">
+    <circle cx="30" cy="285" r="17"/>
+    <circle cx="52" cy="280" r="15"/>
+    <circle cx="850" cy="279" r="17"/>
+    <circle cx="875" cy="285" r="16"/>
+  </g>
+
+  <g fill="#9bcf63">
+    <circle cx="32" cy="278" r="6"/>
+    <circle cx="48" cy="273" r="6"/>
+    <circle cx="854" cy="273" r="6"/>
+    <circle cx="877" cy="278" r="6"/>
+  </g>
+</svg>

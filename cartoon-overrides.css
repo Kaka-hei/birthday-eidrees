@@ -1,0 +1,41 @@
+/* Eidrees invitation – softer, more polished cartoon illustration */
+.cartoon-scene{
+  max-width:370px;
+  margin:0 auto 8px;
+  overflow:visible;
+  filter:drop-shadow(0 7px 8px rgba(53,119,119,.10));
+}
+.cartoon-scene .moon{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:moon-glow 4s ease-in-out infinite;
+  filter:drop-shadow(0 2px 5px rgba(255,190,72,.32));
+}
+.cartoon-scene .star{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:twinkle 2.4s ease-in-out infinite;
+}
+.cartoon-scene .lantern{
+  transform-box:fill-box;
+  transform-origin:top center;
+  filter:drop-shadow(0 3px 3px rgba(115,93,65,.12));
+}
+.portrait-animal{
+  width:clamp(88px,31%,112px);
+  filter:drop-shadow(0 4px 4px rgba(74,105,70,.16));
+}
+.portrait-animal.lamb{width:clamp(78px,25%,94px)}
+.portrait-animal.cat{width:clamp(62px,19%,72px)}
+.portrait-scene{isolation:isolate}
+.photo-frame{
+  border:0;
+  border-radius:0;
+  padding:0;
+  background:transparent;
+  box-shadow:none;
+}
+.photo-frame img{border-radius:0}
+@media(prefers-reduced-motion:reduce){
+  .cartoon-scene .moon,.cartoon-scene .star,.cartoon-scene .lantern{animation:none}
+}
